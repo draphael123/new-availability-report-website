@@ -363,7 +363,7 @@ export default function Home() {
       {profileEntry && (
         <ProfileModal
           entry={profileEntry}
-          history={historicalSnapshots.locationHistory[profileEntry.id]}
+          history={(historicalSnapshots.locationHistory as Record<string, { name: string; category: string; history: { date: string; daysOut: number; change: string }[] }>)[profileEntry.id]}
           onClose={() => setProfileEntry(null)}
           onCompare={() => {
             handleAddToCompare(profileEntry);
