@@ -1,0 +1,157 @@
+{
+  "dailyTrends": [
+    {
+      "date": "2026-01-09",
+      "avgDaysOut": 2.8,
+      "immediateCount": 52,
+      "soonCount": 18,
+      "delayedCount": 6,
+      "improved": 8,
+      "worsened": 12,
+      "stable": 56
+    },
+    {
+      "date": "2026-01-10",
+      "avgDaysOut": 2.5,
+      "immediateCount": 55,
+      "soonCount": 16,
+      "delayedCount": 5,
+      "improved": 14,
+      "worsened": 6,
+      "stable": 56
+    },
+    {
+      "date": "2026-01-11",
+      "avgDaysOut": 2.4,
+      "immediateCount": 57,
+      "soonCount": 15,
+      "delayedCount": 4,
+      "improved": 10,
+      "worsened": 5,
+      "stable": 61
+    },
+    {
+      "date": "2026-01-12",
+      "avgDaysOut": 2.3,
+      "immediateCount": 58,
+      "soonCount": 14,
+      "delayedCount": 4,
+      "improved": 12,
+      "worsened": 4,
+      "stable": 60
+    },
+    {
+      "date": "2026-01-13",
+      "avgDaysOut": 2.2,
+      "immediateCount": 59,
+      "soonCount": 13,
+      "delayedCount": 4,
+      "improved": 9,
+      "worsened": 3,
+      "stable": 64
+    },
+    {
+      "date": "2026-01-14",
+      "avgDaysOut": 2.1,
+      "immediateCount": 60,
+      "soonCount": 12,
+      "delayedCount": 4,
+      "improved": 11,
+      "worsened": 5,
+      "stable": 60
+    },
+    {
+      "date": "2026-01-15",
+      "avgDaysOut": 2.2,
+      "immediateCount": 59,
+      "soonCount": 13,
+      "delayedCount": 4,
+      "improved": 7,
+      "worsened": 5,
+      "stable": 64
+    }
+  ],
+  "weeklyComparison": {
+    "thisWeek": {
+      "avgDaysOut": 2.2,
+      "immediatePercent": 78,
+      "improvedCount": 63
+    },
+    "lastWeek": {
+      "avgDaysOut": 3.1,
+      "immediatePercent": 65,
+      "improvedCount": 45
+    }
+  },
+  "categoryTrends": {
+    "HRT": [
+      { "date": "2026-01-09", "avgDays": 2.5 },
+      { "date": "2026-01-10", "avgDays": 2.3 },
+      { "date": "2026-01-11", "avgDays": 2.1 },
+      { "date": "2026-01-12", "avgDays": 2.0 },
+      { "date": "2026-01-13", "avgDays": 1.9 },
+      { "date": "2026-01-14", "avgDays": 1.8 },
+      { "date": "2026-01-15", "avgDays": 1.9 }
+    ],
+    "TRT": [
+      { "date": "2026-01-09", "avgDays": 2.2 },
+      { "date": "2026-01-10", "avgDays": 2.0 },
+      { "date": "2026-01-11", "avgDays": 1.8 },
+      { "date": "2026-01-12", "avgDays": 1.7 },
+      { "date": "2026-01-13", "avgDays": 1.6 },
+      { "date": "2026-01-14", "avgDays": 1.5 },
+      { "date": "2026-01-15", "avgDays": 1.6 }
+    ],
+    "Provider": [
+      { "date": "2026-01-09", "avgDays": 3.8 },
+      { "date": "2026-01-10", "avgDays": 3.5 },
+      { "date": "2026-01-11", "avgDays": 3.3 },
+      { "date": "2026-01-12", "avgDays": 3.1 },
+      { "date": "2026-01-13", "avgDays": 3.0 },
+      { "date": "2026-01-14", "avgDays": 2.9 },
+      { "date": "2026-01-15", "avgDays": 3.0 }
+    ]
+  },
+  "topImprovers": [
+    { "name": "TRT California", "improvement": -3 },
+    { "name": "HRT Nevada", "improvement": -2 },
+    { "name": "Summer Denny", "improvement": -3 },
+    { "name": "Terray Humphrey", "improvement": -3 },
+    { "name": "Victor Lopez", "improvement": -2 }
+  ],
+  "stateHeatmap": [
+    { "state": "AZ", "hrt": 1, "trt": 1 },
+    { "state": "CA", "hrt": 1, "trt": 1 },
+    { "state": "CO", "hrt": 1, "trt": 1 },
+    { "state": "CT", "hrt": null, "trt": 1 },
+    { "state": "FL", "hrt": 1, "trt": 2 },
+    { "state": "GA", "hrt": null, "trt": 1 },
+    { "state": "ID", "hrt": 2, "trt": 2 },
+    { "state": "IL", "hrt": null, "trt": 1 },
+    { "state": "IN", "hrt": null, "trt": 1 },
+    { "state": "IA", "hrt": 1, "trt": null },
+    { "state": "KY", "hrt": null, "trt": 1 },
+    { "state": "MD", "hrt": 1, "trt": 2 },
+    { "state": "MI", "hrt": 5, "trt": 2 },
+    { "state": "MN", "hrt": 5, "trt": 3 },
+    { "state": "MO", "hrt": null, "trt": 1 },
+    { "state": "MT", "hrt": 1, "trt": 1 },
+    { "state": "NE", "hrt": null, "trt": 1 },
+    { "state": "NV", "hrt": 1, "trt": 1 },
+    { "state": "NH", "hrt": null, "trt": 1 },
+    { "state": "NJ", "hrt": 1, "trt": 1 },
+    { "state": "NM", "hrt": 1, "trt": 2 },
+    { "state": "NY", "hrt": 1, "trt": 1 },
+    { "state": "NC", "hrt": 1, "trt": 2 },
+    { "state": "OH", "hrt": 1, "trt": 1 },
+    { "state": "OR", "hrt": 1, "trt": 2 },
+    { "state": "PA", "hrt": 3, "trt": 4 },
+    { "state": "TN", "hrt": null, "trt": 1 },
+    { "state": "TX", "hrt": 1, "trt": 1 },
+    { "state": "UT", "hrt": null, "trt": 1 },
+    { "state": "VA", "hrt": 1, "trt": 2 },
+    { "state": "WA", "hrt": 5, "trt": 2 },
+    { "state": "WI", "hrt": 2, "trt": 1 }
+  ]
+}
+

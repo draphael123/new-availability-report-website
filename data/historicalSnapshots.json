@@ -1,0 +1,226 @@
+{
+  "lastUpdated": "2026-01-15T03:16:16-05:00",
+  "snapshots": [
+    {
+      "date": "2026-01-09",
+      "scrapedAt": "2026-01-09T03:15:46-05:00",
+      "summary": {
+        "total": 76,
+        "successRate": 100,
+        "averageDaysOut": 2.8,
+        "bestDays": 1,
+        "worstDays": 12,
+        "immediateCount": 52,
+        "soonCount": 18,
+        "delayedCount": 6
+      },
+      "changes": {
+        "improved": 8,
+        "stable": 56,
+        "worsened": 12
+      },
+      "locations": []
+    },
+    {
+      "date": "2026-01-10",
+      "scrapedAt": "2026-01-10T03:13:04-05:00",
+      "summary": {
+        "total": 76,
+        "successRate": 100,
+        "averageDaysOut": 2.5,
+        "bestDays": 1,
+        "worstDays": 11,
+        "immediateCount": 55,
+        "soonCount": 16,
+        "delayedCount": 5
+      },
+      "changes": {
+        "improved": 14,
+        "stable": 56,
+        "worsened": 6
+      },
+      "locations": []
+    },
+    {
+      "date": "2026-01-11",
+      "scrapedAt": "2026-01-11T03:13:24-05:00",
+      "summary": {
+        "total": 76,
+        "successRate": 100,
+        "averageDaysOut": 2.4,
+        "bestDays": 1,
+        "worstDays": 10,
+        "immediateCount": 57,
+        "soonCount": 15,
+        "delayedCount": 4
+      },
+      "changes": {
+        "improved": 10,
+        "stable": 61,
+        "worsened": 5
+      },
+      "locations": []
+    },
+    {
+      "date": "2026-01-12",
+      "scrapedAt": "2026-01-12T03:17:09-05:00",
+      "summary": {
+        "total": 76,
+        "successRate": 100,
+        "averageDaysOut": 2.3,
+        "bestDays": 1,
+        "worstDays": 10,
+        "immediateCount": 58,
+        "soonCount": 14,
+        "delayedCount": 4
+      },
+      "changes": {
+        "improved": 12,
+        "stable": 60,
+        "worsened": 4
+      },
+      "locations": []
+    },
+    {
+      "date": "2026-01-13",
+      "scrapedAt": "2026-01-13T03:15:42-05:00",
+      "summary": {
+        "total": 76,
+        "successRate": 100,
+        "averageDaysOut": 2.2,
+        "bestDays": 1,
+        "worstDays": 9,
+        "immediateCount": 59,
+        "soonCount": 13,
+        "delayedCount": 4
+      },
+      "changes": {
+        "improved": 9,
+        "stable": 64,
+        "worsened": 3
+      },
+      "locations": []
+    },
+    {
+      "date": "2026-01-14",
+      "scrapedAt": "2026-01-14T03:15:17-05:00",
+      "summary": {
+        "total": 76,
+        "successRate": 100,
+        "averageDaysOut": 2.1,
+        "bestDays": 1,
+        "worstDays": 9,
+        "immediateCount": 60,
+        "soonCount": 12,
+        "delayedCount": 4
+      },
+      "changes": {
+        "improved": 11,
+        "stable": 60,
+        "worsened": 5
+      },
+      "locations": []
+    },
+    {
+      "date": "2026-01-15",
+      "scrapedAt": "2026-01-15T03:16:16-05:00",
+      "summary": {
+        "total": 76,
+        "successRate": 100,
+        "averageDaysOut": 2.2,
+        "bestDays": 1,
+        "worstDays": 8,
+        "immediateCount": 59,
+        "soonCount": 13,
+        "delayedCount": 4
+      },
+      "changes": {
+        "improved": 7,
+        "stable": 64,
+        "worsened": 5
+      },
+      "locations": []
+    }
+  ],
+  "locationHistory": {
+    "hrt-az": {
+      "name": "HRT Arizona",
+      "category": "HRT",
+      "history": [
+        { "date": "2026-01-09", "daysOut": 2, "change": "stable" },
+        { "date": "2026-01-10", "daysOut": 1, "change": "improved" },
+        { "date": "2026-01-11", "daysOut": 1, "change": "stable" },
+        { "date": "2026-01-12", "daysOut": 1, "change": "stable" },
+        { "date": "2026-01-13", "daysOut": 1, "change": "stable" },
+        { "date": "2026-01-14", "daysOut": 1, "change": "stable" },
+        { "date": "2026-01-15", "daysOut": 1, "change": "stable" }
+      ]
+    },
+    "hrt-mi": {
+      "name": "HRT Michigan",
+      "category": "HRT",
+      "history": [
+        { "date": "2026-01-09", "daysOut": 7, "change": "worsened" },
+        { "date": "2026-01-10", "daysOut": 6, "change": "improved" },
+        { "date": "2026-01-11", "daysOut": 5, "change": "improved" },
+        { "date": "2026-01-12", "daysOut": 5, "change": "stable" },
+        { "date": "2026-01-13", "daysOut": 5, "change": "stable" },
+        { "date": "2026-01-14", "daysOut": 5, "change": "stable" },
+        { "date": "2026-01-15", "daysOut": 5, "change": "stable" }
+      ]
+    },
+    "hrt-mn": {
+      "name": "HRT Minnesota",
+      "category": "HRT",
+      "history": [
+        { "date": "2026-01-09", "daysOut": 6, "change": "stable" },
+        { "date": "2026-01-10", "daysOut": 5, "change": "improved" },
+        { "date": "2026-01-11", "daysOut": 5, "change": "stable" },
+        { "date": "2026-01-12", "daysOut": 5, "change": "stable" },
+        { "date": "2026-01-13", "daysOut": 5, "change": "stable" },
+        { "date": "2026-01-14", "daysOut": 5, "change": "stable" },
+        { "date": "2026-01-15", "daysOut": 5, "change": "stable" }
+      ]
+    },
+    "provider-summer-denny": {
+      "name": "Summer Denny",
+      "category": "Provider",
+      "history": [
+        { "date": "2026-01-09", "daysOut": 12, "change": "worsened" },
+        { "date": "2026-01-10", "daysOut": 11, "change": "improved" },
+        { "date": "2026-01-11", "daysOut": 10, "change": "improved" },
+        { "date": "2026-01-12", "daysOut": 9, "change": "improved" },
+        { "date": "2026-01-13", "daysOut": 8, "change": "improved" },
+        { "date": "2026-01-14", "daysOut": 8, "change": "stable" },
+        { "date": "2026-01-15", "daysOut": 7, "change": "improved" }
+      ]
+    },
+    "provider-martin-van-dongen": {
+      "name": "Martin Van Dongen",
+      "category": "Provider",
+      "history": [
+        { "date": "2026-01-09", "daysOut": 10, "change": "stable" },
+        { "date": "2026-01-10", "daysOut": 9, "change": "improved" },
+        { "date": "2026-01-11", "daysOut": 8, "change": "improved" },
+        { "date": "2026-01-12", "daysOut": 8, "change": "stable" },
+        { "date": "2026-01-13", "daysOut": 8, "change": "stable" },
+        { "date": "2026-01-14", "daysOut": 8, "change": "stable" },
+        { "date": "2026-01-15", "daysOut": 8, "change": "stable" }
+      ]
+    },
+    "provider-terray-humphrey": {
+      "name": "Terray Humphrey",
+      "category": "Provider",
+      "history": [
+        { "date": "2026-01-09", "daysOut": 9, "change": "worsened" },
+        { "date": "2026-01-10", "daysOut": 8, "change": "improved" },
+        { "date": "2026-01-11", "daysOut": 7, "change": "improved" },
+        { "date": "2026-01-12", "daysOut": 6, "change": "improved" },
+        { "date": "2026-01-13", "daysOut": 6, "change": "stable" },
+        { "date": "2026-01-14", "daysOut": 6, "change": "stable" },
+        { "date": "2026-01-15", "daysOut": 5, "change": "improved" }
+      ]
+    }
+  }
+}
+
