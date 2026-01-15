@@ -188,7 +188,7 @@ export function ProfileModal({ entry, history, onClose, onCompare }: ProfileModa
                         borderRadius: "8px",
                         color: "#fafafa",
                       }}
-                      formatter={(value: number) => [`${value} days`, "Wait Time"]}
+                      formatter={(value) => [`${value} days`, "Wait Time"]}
                     />
                     <Line
                       type="monotone"

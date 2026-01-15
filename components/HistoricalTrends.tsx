@@ -161,7 +161,7 @@ export function HistoricalTrends({ snapshots, locationHistory }: HistoricalTrend
                     borderRadius: "8px",
                     color: "#fafafa",
                   }}
-                  formatter={(value: number) => [`${value.toFixed(1)} days`, "Avg Wait"]}
+                  formatter={(value) => [`${Number(value).toFixed(1)} days`, "Avg Wait"]}
                 />
                 <Area
                   type="monotone"
@@ -223,8 +223,8 @@ export function HistoricalTrends({ snapshots, locationHistory }: HistoricalTrend
                     borderRadius: "8px",
                     color: "#fafafa",
                   }}
-                  formatter={(value: number, name: string) => [
-                    Math.abs(value),
+                  formatter={(value, name) => [
+                    Math.abs(Number(value)),
                     name === "worsened" ? "Worsened" : "Improved",
                   ]}
                 />
@@ -314,7 +314,7 @@ export function HistoricalTrends({ snapshots, locationHistory }: HistoricalTrend
                     borderRadius: "8px",
                     color: "#fafafa",
                   }}
-                  formatter={(value: number) => [`${value} days`, "Wait Time"]}
+                  formatter={(value) => [`${value} days`, "Wait Time"]}
                 />
                 <Line
                   type="monotone"

@@ -217,7 +217,7 @@ export function Charts({
                     borderRadius: "8px",
                     color: "#fafafa",
                   }}
-                  formatter={(value: number) => [`${value.toFixed(1)} days`, "Avg Wait"]}
+                  formatter={(value) => [`${Number(value).toFixed(1)} days`, "Avg Wait"]}
                 />
                 <Area
                   type="monotone"
@@ -251,7 +251,7 @@ export function Charts({
                     borderRadius: "8px",
                     color: "#fafafa",
                   }}
-                  formatter={(value: number) => [`${value.toFixed(1)} days`]}
+                  formatter={(value) => [`${Number(value).toFixed(1)} days`]}
                 />
                 <Legend
                   formatter={(value) => <span className="text-zinc-300">{value}</span>}
@@ -304,9 +304,9 @@ export function Charts({
                     borderRadius: "8px",
                     color: "#fafafa",
                   }}
-                  formatter={(value: number, name: string) => [
-                    Math.abs(value),
-                    name.charAt(0).toUpperCase() + name.slice(1),
+                  formatter={(value, name) => [
+                    Math.abs(Number(value)),
+                    String(name).charAt(0).toUpperCase() + String(name).slice(1),
                   ]}
                 />
                 <Legend
